@@ -7,3 +7,5 @@ A rogue script has generated a "haystack" of 100 commits. Almost every single co
 
 **Your Mission:**
 Checking 100 commits one by one manually would take Mediana all day. Instead, your task is to use the `git bisect` command to perform a binary search. By marking your current state and an older, starting commit, you need to navigate through the history and find the exact commit hash where the needle was dropped!
+
+Not needle
