@@ -84,3 +84,21 @@ Fix mistakes, hunt down bugs, and manage temporary work.
 | **View History** | `git log` |
 | **Temporary Save** | `git stash` |
 | **Undo Changes** | `git restore` / `git reset` |
+
+---
+
+## Usefull Examples
+
+`git branch -r | grep <keyword>` - searches branch having certain keyword in naming(useful to find branch for review) <br>
+`git log --oneline --pretty=format:"%h %an %s" -- "filepath"`- history of changes of file <br>
+`git log -L :function_name:filename.py --pretty=format:"%h %an %s"`- history of changes of function <br> 
+`git merge-base master HEAD` - show the root of your branch <br>
+`git restore --source master filename.py` - restore file to master version <br>
+
+```bash
+# Rebase on latest master/main
+git checkout master
+git pull --rebase
+git checkout <branchname>
+git rebase master 
+git push --force 
