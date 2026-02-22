@@ -1,3 +1,4 @@
 Whiskey
 Beer
 Vodka
+Cheese
