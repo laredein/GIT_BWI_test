@@ -93,6 +93,7 @@ Fix mistakes, hunt down bugs, and manage temporary work.
 `git log --oneline --pretty=format:"%h %an %s" -- "filepath"`- history of changes of file <br>
 `git log -L :function_name:filename.py --pretty=format:"%h %an %s"`- history of changes of function <br> 
 `git merge-base master HEAD` - show the root of your branch <br>
+`pre-commit run --all-files` - run pre commit on local changes <br>
 `git restore --source master filename.py` - restore file to master version <br>
 
 ```bash
